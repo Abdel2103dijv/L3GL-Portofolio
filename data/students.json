@@ -1,3 +1,4 @@
+
 [
   {
     "name": "Thierno Baldé",
@@ -8,5 +9,15 @@
     "skills": [],
     "github": "https://github.com/Tbalde221",
     "linkedin": "https://www.linkedin.com/in/thierno-balde-8ab8b63b1"
+  },
+  {
+    "name": "Abdoulaye Coulibaly",
+    "folder": "abdoulaye-coulibaly",
+    "description": "Étudiant en Génie Logiciel | Développeur Full Stack",
+    "photo": "",
+    "portfolio": "students/abdoulaye-coulibaly/index.html",
+    "skills": [],
+    "github": "https://github.com/Abdel2103dijv",
+    "linkedin": ""
   }
 ]
