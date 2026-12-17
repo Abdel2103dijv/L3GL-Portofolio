@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L3 Génie Logiciel | ISI Dakar</title>
+  <meta name="description" content="Les portfolios des étudiants de la L3 Génie Logiciel de l’ISI Dakar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t } catch (e) { }</script>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpeg">
+</head>
+
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="nav wrap">
+    <a class="brand" href="#accueil"><span class="logo"><img src="assets/logo.jpeg" alt=""
+          onerror="this.remove()"></span>L3 Génie Logiciel</a>
+    <button id="menu" class="btn ghost" aria-expanded="false" aria-controls="liens">Menu</button>
+    <nav id="liens" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a><a href="#promotion">La promotion</a><a href="#etudiants">Les étudiants</a><a
+        href="#contact">Contact</a>
+    </nav>
+    <button id="theme" class="btn ghost">Mode sombre</button>
+  </header>
+  <main id="contenu">
+    <section id="accueil" class="hero wrap">
+      <div>
+        <h1>Une promotion, un dépôt, chacun sa branche.</h1>
+        <p class="lead">La L3 Génie Logiciel de l’ISI Dakar rassemble ici les portfolios de ses étudiants. De futurs
+          ingénieurs logiciels, à découvrir par leur travail.</p>
+        <a class="btn" href="#etudiants">Découvrir les étudiants</a>
+      </div>
+      <img src="assets/images/hero-branches.svg" width="520" height="420"
+        alt="Fenêtre de code reliée à des branches Git qui rejoignent une branche principale">
+    </section>
+    <section id="promotion" class="wrap section">
+      <h2>La promotion</h2>
+      <p class="lead">Notre formation en génie logiciel nous apprend à transformer un besoin en solution informatique
+        qui fonctionne.</p>
+      <dl class="piliers">
+        <div>
+          <dt>Concevoir</dt>
+          <dd>Analyser un besoin et structurer une solution avant d’écrire le code.</dd>
+        </div>
+        <div>
+          <dt>Développer</dt>
+          <dd>Construire des applications lisibles, testables et faciles à faire évoluer.</dd>
+        </div>
+        <div>
+          <dt>Collaborer</dt>
+          <dd>Travailler en équipe, relire le code des autres et partager ses méthodes.</dd>
+        </div>
+        <div>
+          <dt>Innover</dt>
+          <dd>Apprendre en continu et essayer de nouvelles idées sur des projets concrets.</dd>
+        </div>
+      </dl>
+    </section>
+    <section id="etudiants" class="wrap section">
+      <h2>Les étudiants</h2>
+      <label for="recherche">Rechercher par nom</label>
+      <input id="recherche" type="search" placeholder="Prénom ou nom" autocomplete="off">
+      <div id="filtres" class="filtres" role="group" aria-label="Filtrer par compétence" hidden></div>
+      <p id="statut" role="status">Chargement des étudiants…</p>
+      <div id="grille" class="grille"></div>
+      <noscript>
+        <p>Activez JavaScript pour afficher la liste des étudiants.</p>
+      </noscript>
+    </section>
+    <section class="wrap collab">
+      <img src="assets/images/collaboration.svg" width="240" height="180" alt="" loading="lazy">
+      <div>
+        <h2>Ajoutez votre portfolio</h2>
+        <p>Vous êtes en L3 GL ? Forkez le dépôt, créez votre dossier dans <code>students/</code>, ajoutez votre entrée
+          dans <code>students.json</code>, puis ouvrez une Pull Request. Le design de votre portfolio reste entièrement
+          libre.</p>
+        <a class="btn repo" hidden target="_blank" rel="noopener">Contribuer sur GitHub</a>
+        <p class="repo-absent">Le lien du dépôt sera bientôt disponible.</p>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <p><strong>L3 Génie Logiciel</strong><br>ISI Dakar</p>
+      <nav aria-label="Pied de page"><a href="#accueil">Accueil</a><a href="#promotion">La promotion</a><a
+          href="#etudiants">Les étudiants</a><a class="repo" hidden target="_blank" rel="noopener">Dépôt GitHub</a>
+      </nav>
+      <p>© <span id="annee"></span> L3 GL, ISI Dakar</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
