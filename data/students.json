@@ -8,5 +8,6 @@
     "skills": [],
     "github": "https://github.com/Tbalde221",
     "linkedin": "https://www.linkedin.com/in/thierno-balde-8ab8b63b1"
-  }
+  },
+  { "name": "Ibrahima Ba", "folder": "IbrahimaBa", "description": "Étudiant en Licence professionnelle de Génie logiciel à l\u2019ISI Dakar. Développement web et applications.", "photo": "students/IbrahimaBa/img/photo.jpg", "portfolio": "students/IbrahimaBa/index.html", "skills": ["Python", "Flask", "Java", "HTML", "CSS", "JavaScript", "WordPress"], "github": "https://github.com/Brahimdiaz1O", "linkedin": "https://www.linkedin.com/in/ibrahima-ba-3a8739372" }
 ]
